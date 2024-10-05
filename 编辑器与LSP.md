@@ -30,11 +30,11 @@
 
 ### 什么是LSP
 
-[LSP（Language Server Protocol](https://microsoft.github.io/language-server-protocol/) 是由微软发起的一种编辑器与语言服务器之间通信的协议规范。
+[LSP (Language Server Protocol)](https://microsoft.github.io/language-server-protocol/) 是由微软发起的一种编辑器与语言服务器之间通信的协议规范。
 
 它将传统IDE需要实现的代码补全、诊断、建议、文档甚至项目管理等功能与编辑器相分离，使用独立的服务来完成这些功能，
 
-而编辑器只需要按照协议规范与服务器进行通信即可，这样就大大减少了工作量，同时使编辑器可以轻松地支持各种编程语言
+而编辑器只需要按照协议规范与服务器进行通信即可，这样就大大减少了工作量，同时使编辑器可以轻松地支持各种编程语言。
 
 目前LSP的生态已经逐步完善，主流编辑器均已支持LSP或者有了对应的插件，如VSCode、Vim、Emacs等...
 
